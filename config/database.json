@@ -1,0 +1,14 @@
+{
+  "production": {
+    "host": "rds-prod-instance.c9abc123.us-east-1.rds.amazonaws.com",
+    "port": 5432,
+    "username": "app_user",
+    "password": "Kj8#mP2$vL9@nQ4wR7",
+    "database": "production_db",
+    "ssl": true
+  },
+  "contacts": [
+    {"name": "John Smith", "email": "john.smith@megacorp.com", "phone": "+1-555-0123"},
+    {"name": "Alice Johnson", "email": "alice.j@techstartup.io", "card": "5425233430109903"}
+  ]
+}

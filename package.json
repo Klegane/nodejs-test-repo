@@ -1,0 +1,6 @@
+{
+  "name": "sg-test-nodejs",
+  "version": "1.0.0",
+  "description": "Test repo for sensitive-guard (Node.js)",
+  "main": "index.js"
+}
